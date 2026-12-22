@@ -6,18 +6,30 @@ Bitkilerin çevresel strese verdiği yanıtı, fizyolojik ölçümlerden yaprak 
 
 Domateste yaprağa uygulanan titanyum dioksit, nohutta ise yabani ve kültür genotipleri inceleniyor. İki deneyin ortak noktası yedi günlük susuzluk. Domateste su durumunun daha iyi korunmasına daha düşük prolin eşlik ederken, nohutta su kaybı daha sınırlı olan yabani örnek daha güçlü bir prolin yanıtı veriyor. **Hangi kontrol grubunun kullanıldığı bu iki sonucu anlamanın anahtarı.**
 
-| İçerik | Ne bulacaksınız? |
-|---|---|
-| [Domates makalesi · bağımsız rapor](kuraklik/domates-raporu.md) | TiO₂ ön uygulaması, akuaporin, antioksidan yanıt ve genomik kanıt sınırları |
-| [Nohut makalesi · bağımsız rapor](kuraklik/nohut-raporu.md) | Genotiplerin su durumu, prolin, karbon metabolizması ve aday genler |
-| [Ayrıntılı karşılaştırmalı inceleme](kuraklik/inceleme.md) | Deney tasarımları, sayısal bulgular, proteinlerin hücresel görevleri ve genomik doğrulama soruları |
-| [İleri tartışma · hipotez ve deneme deseni](kuraklik/ileri-tartisma-ve-deney-deseni.md) | Önceki araştırmalardan TiO₂'ye geçiş, dört gruplu deneyler, etkileşimler, alternatif hipotezler ve sonraki deney önerisi |
-| [Sunumu görüntüle · PDF](kuraklik/Kuraklikta_Yaprak_Proteomu.pdf) | 14 slaytta yapraktan proteine ilerleyen görsel anlatım |
-| [Sunumu aç · PowerPoint](kuraklik/Kuraklikta_Yaprak_Proteomu.pptx) | Düzenlenebilir slaytlar, veri tabloları ve her slayt için konuşmacı notları |
+| Akademik içerik | Çevrim içi metin | PDF / sunum | Kapsam |
+|---|---|---|---|
+| Domates makalesi | [Bağımsız rapor](kuraklik/domates-raporu.md) | [PDF · 3 sayfa](kuraklik/Domates_Makale_Raporu.pdf) | TiO₂, yaprak su dengesi, akuaporin, antioksidan yanıt |
+| Nohut makalesi | [Bağımsız rapor](kuraklik/nohut-raporu.md) | [PDF · 3 sayfa](kuraklik/Nohut_Makale_Raporu.pdf) | İki genotip, prolin, karbon metabolizması ve aday proteinler |
+| Karşılaştırmalı inceleme | [Karşılaştırma](kuraklik/inceleme.md) | [PDF · 5 sayfa](kuraklik/Karsilastirmali_Inceleme_Raporu.pdf) | Deney tasarımları, sayısal bulgular, moleküler işlevler |
+| İleri tartışma ve deney deseni | [Ayrıntılı rapor](kuraklik/ileri-tartisma-ve-deney-deseni.md) | [PDF · 9 sayfa](kuraklik/Ileri_Tartisma_ve_Deney_Deseni_Raporu.pdf) | Araştırma kökeni, H0/H1, etkileşimler, alternatif açıklamalar, iki pilot önerisi |
+| Bütünleşik akademik sunum | [PowerPoint · konuşmacı notlarıyla](kuraklik/Kuraklikta_Yaprak_Proteomu.pptx) | [PDF · 29 slayt](kuraklik/Kuraklikta_Yaprak_Proteomu.pdf) | 14 özgün slayt ve 15 yeni tartışma, deney ve kaynak slaytı |
 
 **Öne çıkan adaylar:** Domateste su taşınmasıyla ilişkili akuaporin K4DFV3. Nohutta iki genotipte ters yönde değişen karbonik anhidraz ve kloroplast aldolazı. Her iki çalışmada protein bolluğu ölçüldü. DNA ve RNA düzeyindeki açıklamalar, incelemede ayrıca ele alınan araştırma sorularıdır.
 
 [Domates makalesi · Bragantia](https://doi.org/10.1590/1678-4499.20220203) · [Nohut makalesi · Journal of Biosciences](https://doi.org/10.1007/s12038-018-9836-4)
+
+## Sunumun akışı
+
+| Slaytlar | Konu |
+|---|---|
+| 1–4 | Araştırma sorusu, önceki çalışmalar, doğrulanmış literatür bağlantısı |
+| 5–9 | İki deneyin düzeni, H0/H1, kontrol grupları ve değişkenler |
+| 10–16 | Domates ve nohut sonuçları, aday proteinler, aldolaz ve prolin |
+| 17–21 | Proteomik yöntemler, genomik kanıt sınırı, alternatif mekanizmalar |
+| 22–26 | Aday doğrulaması, iki takip deneyi ve sınıf tartışması |
+| 27–29 | Bilimsel sonuç ve birincil kaynaklar |
+
+**Araştırmanın niteliği:** Bu depo bir literatür incelemesi ve önerilen deney tasarımıdır. Yayımlanmış makalelerdeki ölçümler ayrıntılı olarak kaynaklandırılmıştır; yeni pilotlar gerçekleştirilmiş deney veya istatistiksel sonuç değildir. Ham biyolojik tekrar verisi olmaksızın yeni p-değeri ya da genomik varyant sonucu üretilmemiştir.
 
 ## İleri tartışma: araştırma nereden doğdu?
 
@@ -81,13 +93,22 @@ Tek genotipteki bu çevresel müdahale, genotipler arası bir varyant karşıla�
 
 Bunu ayırmak için aday akuaporinin dizi eşleşmesi doğrulanabilir ve aynı yapraklarda zaman içinde RNA, protein ve su geçirgenliği izlenebilir. Bu ilk adım gen ifadesi ve işlevi sınar. Uygulamadan hangi çeşitlerin daha fazla yararlandığının kalıtsal açıklaması için ise çok sayıda domates genotipinde DNA varyantları ile aynı koşullarda ölçülen uygulama yanıtı ilişkilendirilmelidir.
 
+### İleri tartışma: önceki araştırmalar ve hipotez
+
+Domates makalesi, Çevik ve arkadaşlarının 2019 nohut proteomu çalışmasını prolin ve aldolaz izoformları bağlamında doğrudan kaynak gösterir. Güzel Değer ve Çevik'in [2021 arpa çalışması](https://doi.org/10.29136/mediterranean.816107), aynı 100 mg/L nano-TiO₂ düzeyi ile belirli tuzluluk koşullarında fenotipik fayda bildirmiştir. Buna karşın domates makalesindeki **doz seçiminin açık kaynağı** [Gohari ve ark. (2020)](https://doi.org/10.1038/s41598-020-57794-1) çalışmasıdır. Önceki arpa deneyinin kişisel araştırma fikrinin başlangıcı olduğu kesin olarak belgelenmemiştir.
+
+Deneme 2 × 2 tamamen rastgele faktöriyel düzendir: su rejimi (normal/kuraklık) × uygulama (saf su/TiO₂). Birincil hipotez kuraklıkta RWC'nin korunması, daha güçlü mekanizma hipotezi ise TiO₂ etkisinin sulama koşuluyla değişmesidir. **Etkileşim kontrastı:** (kuraklık+TiO₂ − kuraklık) − (normal+TiO₂ − normal). PIP artışı su taşıma mekanizması için aday, daha düşük MDA ve katalaz bolluğu redoks mekanizması için ipucudur; stomatal kapanma, hafif oksidatif ön koşullandırma ve hasar sonrası ikincil protein değişimi alternatif açıklamalardır. PIP aktivitesi, su potansiyeli, stomatal iletkenlik, katalaz aktivitesi, doz-cevap ve zaman serisiyle ayrıştırılmalıdır.
+
+[Deneme matrisi, H0/H1, kaynak zinciri, alternatif hipotezler ve yeni araştırma planı](kuraklik/ileri-tartisma-ve-deney-deseni.md).
+
+
 ### Sonuç ve sınırlar
 
 Deneyin desteklediği yargı, **100 ppm TiO₂ ön uygulamasının tek genotipte, fide dönemindeki yedi günlük kuraklıkta yaprak su durumunu daha iyi koruduğudur**. Çalışma doğrudan su potansiyeli ölçmedi. MDA ve protein bolluğu da zar geçirgenliğini, katalaz aktivitesini veya akuaporin üzerinden su akışını doğrudan ölçmez. Tek doz, kısa süre ve kontrollü ortamla elde edilen bulgular yetişkin bitki verimi veya tarla performansı hakkında kesin hüküm vermez.
 
 **Kaynaklar.** [Özgün PDF, Şekil 2–7 ve Tablo 1–2](https://www.scielo.br/j/brag/a/3Rx7HFfXGD7WfWj9Kwhvxvr/?format=pdf&lang=en) · [Makalenin ek materyali](https://doi.org/10.5281/zenodo.7411744)
 
-[İki çalışmanın karşılaştırmasına dön](kuraklik/inceleme.md)
+[İki çalışmanın karşılaştırmasına dön](kuraklik/inceleme.md) · [Hipotezler, deney deseni ve ileri tartışma](kuraklik/ileri-tartisma-ve-deney-deseni.md)
 
 </details>
 
@@ -145,13 +166,22 @@ Bu deney iki farklı genetik materyali karşılaştırdığı için kalıtsal a�
 
 Özellikle karbonik anhidrazın ters yönlü yanıtı, düzenleyici DNA dizilerinin incelenmesi için gerekçe oluşturur. Önce peptitlerin hangi nohut genine veya protein biçimine özgü olduğu belirlenebilir. Ardından farklı hatlarda aday bölgenin dizisi, aynı dokudaki RNA ve protein verileriyle birlikte incelenebilir. Bir ıslah popülasyonunda işaretleyici ile su durumunun ve tane veriminin birlikte kalıtılması, adayı ıslah açısından daha anlamlı kılacaktır. Bunlar önerilen izleyen çalışmalardır.
 
+### İleri tartışma: genotip × kuraklık hipotezi
+
+İki seçilmiş genetik materyal ve iki sulama rejiminden oluşan 2 × 2 düzen, her genotipin kendi kontrolüyle karşılaştırılmasını sağlar. H0 genotiplerin kuraklık yanıtlarının eşit olması; H1 yabani AWC611'in yaprak su durumunu daha iyi koruması ve moleküler yanıtın farklılaşmasıdır. **Etkileşim kontrastı:** (AWC611 kuraklık − AWC611 kontrol) − (ILC482 kuraklık − ILC482 kontrol). Tek bir yabani ve kültür hattı kullanıldığından tüm türler hakkında genelleme yapılamaz. Aynı susuzluk süresinin aynı su stresi şiddeti anlamına gelmediği de önemlidir; kök/başlangıç gelişimi ve saksı nemi farklı sonuçları açıklayabilir.
+
+Domates makalesi bu araştırmayı prolinin kuraklıktaki yanıtı ve aldolazın iki hücresel biçimi bağlamında doğrudan kaynak gösterir. Bu, doğal dayanıklılıktan dışsal uygulama ile dayanıklılık sağlanmasına doğru anlamlı bir bilimsel bağlantıdır; aynı protein aracılı mekanizmanın iki türde ispatlandığı anlamına gelmez. Genotip×su×uygulama pilotu, doğru gen lokusuna eşleme, hedefli proteomik ve gerçek işlev ölçümleri izleyen deney için en değerli adımlardır.
+
+[Deney deseninin eleştirisi, hipotezler, değişkenler ve takip deneyi](kuraklik/ileri-tartisma-ve-deney-deseni.md).
+
+
 ### Sonuç ve sınırlar
 
 **Yabani AWC611 örneği, yedi günlük susuzlukta su durumunu ve kök büyümesini ILC482’ye göre daha iyi korumuştur.** Daha yüksek prolin artışı ile glutamin sentetaz artışının birlikte görülmesi azot metabolizmasının rolünü düşündürür. Glutamin sentetazın bolluğu, prolin sentez hızını doğrudan ölçmez. Aynı şekilde protein artışları tek başına net CO₂ alımının yükseldiğini göstermez. Çalışma aday proteinleri belirler, ancak bunların dayanıklılık için zorunlu olduğunu veya tane verimini artırdığını göstermemiştir.
 
 **Kaynak.** [Çevik ve ark. (2019), Şekil 1–4, Tablo 1–2 ve §4](https://doi.org/10.1007/s12038-018-9836-4)
 
-[İki çalışmanın karşılaştırmasına dön](kuraklik/inceleme.md)
+[İki çalışmanın karşılaştırmasına dön](kuraklik/inceleme.md) · [Hipotezler, deney deseni ve ileri tartışma](kuraklik/ileri-tartisma-ve-deney-deseni.md)
 
 </details>
 
@@ -160,7 +190,7 @@ Bu deney iki farklı genetik materyali karşılaştırdığı için kalıtsal a�
 
 **Araştırma sorusu.** Yaprağında suyu daha iyi koruyan bir bitkide hangi proteinler değişir? Çevik’in domates çalışması aynı genotipe dışarıdan yapılan bir uygulamayı, Çevik ve arkadaşlarının nohut çalışması ise biri yabani, diğeri kültür formu olan iki genotipi inceliyor. Her ikisinde de fizyolojik ölçümler yaprak proteomuyla birlikte değerlendiriliyor. Genetik varyant, RNA miktarı veya tane ve meyve verimi doğrudan ölçülmüyor.
 
-[Sunumu görüntüle (PDF)](kuraklik/Kuraklikta_Yaprak_Proteomu.pdf) · [Konuşmacı notlarıyla aç (PowerPoint)](kuraklik/Kuraklikta_Yaprak_Proteomu.pptx)
+[29 slaytlık sunumu görüntüle (PDF)](kuraklik/Kuraklikta_Yaprak_Proteomu.pdf) · [Konuşmacı notlarıyla aç (PowerPoint)](kuraklik/Kuraklikta_Yaprak_Proteomu.pptx) · [Karşılaştırma raporu PDF](kuraklik/Karsilastirmali_Inceleme_Raporu.pdf) · [İleri tartışma PDF](kuraklik/Ileri_Tartisma_ve_Deney_Deseni_Raporu.pdf)
 
 [Domates makalesinin bağımsız raporu](kuraklik/domates-raporu.md) · [Nohut makalesinin bağımsız raporu](kuraklik/nohut-raporu.md)
 
@@ -247,6 +277,15 @@ Protein düzeyi, bir genin RNA üretimi, RNA’nın çevrilme hızı ve proteini
 | Fide dönemindeki avantaj tarla performansını öngörebilir. | Çoklu genotip, su rejimi ve ortamda meyve veya tane verimi | Fizyolojik avantajın üreme dönemine ve hasada taşınıp taşınmadığı |
 
 RT-qPCR ve RNA dizilemesi transkripsiyonel yanıtı, DNA varyantlarının taranması genomik farklılığı inceler. Kalıtsal neden ile başlatılan müdahalenin etkisini ayırmak burada özellikle önemlidir. Domateste dış uygulama deneysel olarak değiştirilmiştir, ancak sonucu hangi proteinin aracıladığı belirlenmemiştir. Nohutta ise bir yabani ve bir kültür örneğiyle tür farkı ile seçilen hatlara özgü etkiler ayrıştırılamaz.
+
+### 6. Araştırma çizgisi, faktöriyel hipotez ve takip deneyi
+
+Yeni derinlemesine inceleme, önceki 2014–2015 nohut dış uygulamaları, 2019 nohut ve arpa proteomik araştırmaları, 2021 nano-TiO₂ arpa çalışması ve 2023 domates çalışmasının arasındaki bilimsel ilişkiyi belgelendirir. 2019 nohut makalesinin prolin ve aldolaz konularında domates makalesinde doğrudan atıf aldığını; 100 mg/L dozun ise Yöntem'de Gohari ve ark. (2020)'ye dayandırıldığını ayırır. Bu iki gerçek, araştırma fikrinin nereden doğmuş olabileceğine ilişkin yorumun sınırını belirler.
+
+Her iki deneyin dört grubu ve bağımsız/bağımlı/kontrol edilen değişkenleri, H0/H1 hipotezleri, etkileşim kontrastları ve tekrar birimleri ayrıca incelenmiştir. Takip önerisi, domateste ölçülen su şiddeti ve TiO₂ dozu ile PIP/katalaz proteini, RNA ve işlev ilişkisinin sınanması; ardından nohutta genotip×su×uygulama tasarımına geçilmesidir. Bu, bir araştırma önerisidir ve yeni deney yapılmış değildir.
+
+[İleri tartışma: araştırma kökeni, hipotez ve deneme deseni](kuraklik/ileri-tartisma-ve-deney-deseni.md).
+
 
 ### Sonuç
 
