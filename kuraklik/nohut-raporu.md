@@ -51,6 +51,14 @@ Bu deney iki farklı genetik materyali karşılaştırdığı için kalıtsal a�
 
 Özellikle karbonik anhidrazın ters yönlü yanıtı, düzenleyici DNA dizilerinin incelenmesi için gerekçe oluşturur. Önce peptitlerin hangi nohut genine veya protein biçimine özgü olduğu belirlenebilir. Ardından farklı hatlarda aday bölgenin dizisi, aynı dokudaki RNA ve protein verileriyle birlikte incelenebilir. Bir ıslah popülasyonunda işaretleyici ile su durumunun ve tane veriminin birlikte kalıtılması, adayı ıslah açısından daha anlamlı kılacaktır. Bunlar önerilen izleyen çalışmalardır.
 
+## İleri tartışma: genotip × kuraklık hipotezi
+
+İki seçilmiş genetik materyal ve iki sulama rejiminden oluşan 2 × 2 düzen, her genotipin kendi kontrolüyle karşılaştırılmasını sağlar. H0 genotiplerin kuraklık yanıtlarının eşit olması; H1 yabani AWC611'in yaprak su durumunu daha iyi koruması ve moleküler yanıtın farklılaşmasıdır. **Etkileşim kontrastı:** (AWC611 kuraklık − AWC611 kontrol) − (ILC482 kuraklık − ILC482 kontrol). Tek bir yabani ve kültür hattı kullanıldığından tüm türler hakkında genelleme yapılamaz. Aynı susuzluk süresinin aynı su stresi şiddeti anlamına gelmediği de önemlidir; kök/başlangıç gelişimi ve saksı nemi farklı sonuçları açıklayabilir.
+
+Domates makalesi bu araştırmayı prolinin kuraklıktaki yanıtı ve aldolazın iki hücresel biçimi bağlamında doğrudan kaynak gösterir. Bu, doğal dayanıklılıktan dışsal uygulama ile dayanıklılık sağlanmasına doğru anlamlı bir bilimsel bağlantıdır; aynı protein aracılı mekanizmanın iki türde ispatlandığı anlamına gelmez. Genotip×su×uygulama pilotu, doğru gen lokusuna eşleme, hedefli proteomik ve gerçek işlev ölçümleri izleyen deney için en değerli adımlardır.
+
+[Deney deseninin eleştirisi, hipotezler, değişkenler ve takip deneyi](ileri-tartisma-ve-deney-deseni.md).
+
 ## Sonuç ve sınırlar
 
 **Yabani AWC611 örneği, yedi günlük susuzlukta su durumunu ve kök büyümesini ILC482’ye göre daha iyi korumuştur.** Daha yüksek prolin artışı ile glutamin sentetaz artışının birlikte görülmesi azot metabolizmasının rolünü düşündürür. Glutamin sentetazın bolluğu, prolin sentez hızını doğrudan ölçmez. Aynı şekilde protein artışları tek başına net CO₂ alımının yükseldiğini göstermez. Çalışma aday proteinleri belirler, ancak bunların dayanıklılık için zorunlu olduğunu veya tane verimini artırdığını göstermemiştir.
