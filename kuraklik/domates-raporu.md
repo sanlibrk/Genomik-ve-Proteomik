@@ -43,6 +43,14 @@ Tek genotipteki bu çevresel müdahale, genotipler arası bir varyant karşıla�
 
 Bunu ayırmak için aday akuaporinin dizi eşleşmesi doğrulanabilir ve aynı yapraklarda zaman içinde RNA, protein ve su geçirgenliği izlenebilir. Bu ilk adım gen ifadesi ve işlevi sınar. Uygulamadan hangi çeşitlerin daha fazla yararlandığının kalıtsal açıklaması için ise çok sayıda domates genotipinde DNA varyantları ile aynı koşullarda ölçülen uygulama yanıtı ilişkilendirilmelidir.
 
+## İleri tartışma: önceki araştırmalar ve hipotez
+
+Domates makalesi, Çevik ve arkadaşlarının 2019 nohut proteomu çalışmasını prolin ve aldolaz izoformları bağlamında doğrudan kaynak gösterir. Güzel Değer ve Çevik'in [2021 arpa çalışması](https://doi.org/10.29136/mediterranean.816107), aynı 100 mg/L nano-TiO₂ düzeyi ile belirli tuzluluk koşullarında fenotipik fayda bildirmiştir. Buna karşın domates makalesindeki **doz seçiminin açık kaynağı** [Gohari ve ark. (2020)](https://doi.org/10.1038/s41598-020-57794-1) çalışmasıdır. Önceki arpa deneyinin kişisel araştırma fikrinin başlangıcı olduğu kesin olarak belgelenmemiştir.
+
+Deneme 2 × 2 tamamen rastgele faktöriyel düzendir: su rejimi (normal/kuraklık) × uygulama (saf su/TiO₂). Birincil hipotez kuraklıkta RWC'nin korunması, daha güçlü mekanizma hipotezi ise TiO₂ etkisinin sulama koşuluyla değişmesidir. **Etkileşim kontrastı:** (kuraklık+TiO₂ − kuraklık) − (normal+TiO₂ − normal). PIP artışı su taşıma mekanizması için aday, daha düşük MDA ve katalaz bolluğu redoks mekanizması için ipucudur; stomatal kapanma, hafif oksidatif ön koşullandırma ve hasar sonrası ikincil protein değişimi alternatif açıklamalardır. PIP aktivitesi, su potansiyeli, stomatal iletkenlik, katalaz aktivitesi, doz-cevap ve zaman serisiyle ayrıştırılmalıdır.
+
+[Deneme matrisi, H0/H1, kaynak zinciri, alternatif hipotezler ve yeni araştırma planı](ileri-tartisma-ve-deney-deseni.md).
+
 ## Sonuç ve sınırlar
 
 Deneyin desteklediği yargı, **100 ppm TiO₂ ön uygulamasının tek genotipte, fide dönemindeki yedi günlük kuraklıkta yaprak su durumunu daha iyi koruduğudur**. Çalışma doğrudan su potansiyeli ölçmedi. MDA ve protein bolluğu da zar geçirgenliğini, katalaz aktivitesini veya akuaporin üzerinden su akışını doğrudan ölçmez. Tek doz, kısa süre ve kontrollü ortamla elde edilen bulgular yetişkin bitki verimi veya tarla performansı hakkında kesin hüküm vermez.
