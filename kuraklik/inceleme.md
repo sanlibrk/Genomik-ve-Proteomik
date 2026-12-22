@@ -90,6 +90,14 @@ Protein düzeyi, bir genin RNA üretimi, RNA’nın çevrilme hızı ve proteini
 
 RT-qPCR ve RNA dizilemesi transkripsiyonel yanıtı, DNA varyantlarının taranması genomik farklılığı inceler. Kalıtsal neden ile başlatılan müdahalenin etkisini ayırmak burada özellikle önemlidir. Domateste dış uygulama deneysel olarak değiştirilmiştir, ancak sonucu hangi proteinin aracıladığı belirlenmemiştir. Nohutta ise bir yabani ve bir kültür örneğiyle tür farkı ile seçilen hatlara özgü etkiler ayrıştırılamaz.
 
+## 6. Araştırma çizgisi, faktöriyel hipotez ve takip deneyi
+
+Yeni derinlemesine inceleme, önceki 2014–2015 nohut dış uygulamaları, 2019 nohut ve arpa proteomik araştırmaları, 2021 nano-TiO₂ arpa çalışması ve 2023 domates çalışmasının arasındaki bilimsel ilişkiyi belgelendirir. 2019 nohut makalesinin prolin ve aldolaz konularında domates makalesinde doğrudan atıf aldığını; 100 mg/L dozun ise Yöntem'de Gohari ve ark. (2020)'ye dayandırıldığını ayırır. Bu iki gerçek, araştırma fikrinin nereden doğmuş olabileceğine ilişkin yorumun sınırını belirler.
+
+Her iki deneyin dört grubu ve bağımsız/bağımlı/kontrol edilen değişkenleri, H0/H1 hipotezleri, etkileşim kontrastları ve tekrar birimleri ayrıca incelenmiştir. Takip önerisi, domateste ölçülen su şiddeti ve TiO₂ dozu ile PIP/katalaz proteini, RNA ve işlev ilişkisinin sınanması; ardından nohutta genotip×su×uygulama tasarımına geçilmesidir. Bu, bir araştırma önerisidir ve yeni deney yapılmış değildir.
+
+[İleri tartışma: araştırma kökeni, hipotez ve deneme deseni](ileri-tartisma-ve-deney-deseni.md).
+
 ## Sonuç
 
 Domateste TiO₂ ön uygulamasına daha iyi yaprak su durumu, daha az lipit peroksidasyonu ve daha bol bir akuaporin eşlik etmiştir. Nohutta aynı süre susuz kalan yabani genotip, kültür hattına göre kök uzunluğunu ve yaprak su içeriğini daha iyi korumuş, karbon metabolizmasındaki bazı proteinler iki genotipte ters yönde değişmiştir. İki makalenin ortak katkısı, **ölçülmüş bir bitki özelliğini belirli protein adaylarıyla ilişkilendirmeleridir**. Kalıtsal neden, protein aktivitesi ve verim üzerindeki sonuçlar için ek kanıt gerekir.
