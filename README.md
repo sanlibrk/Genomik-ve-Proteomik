@@ -11,12 +11,27 @@ Domateste yaprağa uygulanan titanyum dioksit, nohutta ise yabani ve kültür ge
 | [Domates makalesi · bağımsız rapor](kuraklik/domates-raporu.md) | TiO₂ ön uygulaması, akuaporin, antioksidan yanıt ve genomik kanıt sınırları |
 | [Nohut makalesi · bağımsız rapor](kuraklik/nohut-raporu.md) | Genotiplerin su durumu, prolin, karbon metabolizması ve aday genler |
 | [Ayrıntılı karşılaştırmalı inceleme](kuraklik/inceleme.md) | Deney tasarımları, sayısal bulgular, proteinlerin hücresel görevleri ve genomik doğrulama soruları |
+| [İleri tartışma · hipotez ve deneme deseni](kuraklik/ileri-tartisma-ve-deney-deseni.md) | Önceki araştırmalardan TiO₂'ye geçiş, dört gruplu deneyler, etkileşimler, alternatif hipotezler ve sonraki deney önerisi |
 | [Sunumu görüntüle · PDF](kuraklik/Kuraklikta_Yaprak_Proteomu.pdf) | 14 slaytta yapraktan proteine ilerleyen görsel anlatım |
 | [Sunumu aç · PowerPoint](kuraklik/Kuraklikta_Yaprak_Proteomu.pptx) | Düzenlenebilir slaytlar, veri tabloları ve her slayt için konuşmacı notları |
 
 **Öne çıkan adaylar:** Domateste su taşınmasıyla ilişkili akuaporin K4DFV3. Nohutta iki genotipte ters yönde değişen karbonik anhidraz ve kloroplast aldolazı. Her iki çalışmada protein bolluğu ölçüldü. DNA ve RNA düzeyindeki açıklamalar, incelemede ayrıca ele alınan araştırma sorularıdır.
 
 [Domates makalesi · Bragantia](https://doi.org/10.1590/1678-4499.20220203) · [Nohut makalesi · Journal of Biosciences](https://doi.org/10.1007/s12038-018-9836-4)
+
+## İleri tartışma: araştırma nereden doğdu?
+
+Çevik ve arkadaşlarının **2019 nohut proteomu makalesi**, 2023 domates çalışmasında prolin ve aldolaz bağlamında doğrudan atıf almıştır. Ayrıca [Güzel Değer ve Çevik (2021)](https://doi.org/10.29136/mediterranean.816107), aynı nano-TiO₂ maddesinin 100 mg/L düzeyinde belirli tuzluluk koşullarında arpa çimlenmesi ve büyümesi için yarar bildirmiştir. Bunlar doğal tolerans ve dışsal uygulamanın fenotipik etkisinden moleküler mekanizmaya geçiş için güçlü araştırma öncülleridir. **Doz seçiminin makalede açıkça verilen kaynağı ise [Gohari ve ark. (2020)](https://doi.org/10.1038/s41598-020-57794-1)'dır.** Araştırmacının kişisel başlangıç fikrinin hangi deney olduğu yayımlanmış verilerden kesinleştirilemez.
+
+| Tartışma ekseni | Domates | Nohut |
+|---|---|---|
+| Faktörler | Su × TiO₂ | Genotip × su |
+| Ana hipotez | TiO₂ stres altında RWC'yi korur. | AWC611 ve ILC482 kuraklığa farklı yanıt verir. |
+| Neden proteomik? | Dış uygulamanın fizyolojik etkisine eşlik eden aday proteinleri belirlemek. | Doğal toleransı farklı iki hatta aday protein süreçlerini belirlemek. |
+| Kritik ayrım | PIP ve katalaz bolluğu işlevsel aktivite değildir. | Karbon metabolizması farkı neden de olabilir, farklı stres yükünün sonucu da. |
+| Sonraki adım | Doz, su şiddeti ve zaman serisi ile mekanizma testi. | Birden çok hat ve genotip×su×uygulama deneyi. |
+
+[**Kaynak zincirini, H0/H1 hipotezlerini, bütün deney gruplarını, değişkenleri, ileri proteomik tartışmayı, 48 saksılık örnek pilot deseni ve sınıf tartışması sorularını incele →**](kuraklik/ileri-tartisma-ve-deney-deseni.md)
 
 ## Raporları bu sayfada oku
 
